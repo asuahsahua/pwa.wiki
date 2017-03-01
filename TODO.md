@@ -2,7 +2,7 @@ PWA Signup Plans
 
 Frontend
 
-- [ ] Log in using Discord SSO
+- [x] Log in using Discord SSO
 - [ ] Can associate your account with an in-game character
     - [ ] Two people cannot associate with one character
     - [ ] If more than one, set one as your 'primary' for use by the bot
