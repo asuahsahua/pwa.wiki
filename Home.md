@@ -4,9 +4,9 @@
 
 - [x] Log in using Discord SSO
 - [x] Can associate your account with an in-game character
-    - [ ] Two people cannot associate with one character
+    - [x] Two people cannot associate with one character
     - [ ] If more than one, set one as your 'primary' for use by the bot
-    - [ ] Can modify the association after the first time
+    - [x] Can delete the association
 - [x] Can specify your timezone, all dates should use this timezone
 - [x] Anybody can open a new event for signups
     - [x] Specify number of players (ie 5 for M+, 30 for heroic raid, 20 for mythic raid)
