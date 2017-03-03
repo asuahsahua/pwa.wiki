@@ -7,6 +7,7 @@
     - [x] Two people cannot associate with one character
     - [ ] If more than one, set one as your 'primary' for use by the bot
     - [x] Can delete the association
+    - [x] Set roles
 - [x] Can specify your timezone, all dates should use this timezone
 - [x] Anybody can open a new event for signups
     - [x] Specify number of players (ie 5 for M+, 30 for heroic raid, 20 for mythic raid)
