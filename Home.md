@@ -3,14 +3,14 @@
 #### Frontend
 
 - [x] Log in using Discord SSO
-- [ ] Can associate your account with an in-game character
+- [x] Can associate your account with an in-game character
     - [ ] Two people cannot associate with one character
     - [ ] If more than one, set one as your 'primary' for use by the bot
-- [ ] Can modify the association after the first time
-- [ ] Can specify your timezone, all dates should use this timezone
-- [ ] Anybody can open a new event for signups
-    - [ ] Specify number of players (ie 5 for M+, 30 for heroic raid, 20 for mythic raid)
-    - [ ] Specify when it starts and ends
+    - [ ] Can modify the association after the first time
+- [x] Can specify your timezone, all dates should use this timezone
+- [x] Anybody can open a new event for signups
+    - [x] Specify number of players (ie 5 for M+, 30 for heroic raid, 20 for mythic raid)
+    - [x] Specify when it starts and ends
     - [ ] Specify if standbys are allowed
 - [ ] Anybody can sign up for an event
     - [ ] Specifies role/roles
